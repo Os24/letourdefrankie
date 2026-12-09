@@ -16,6 +16,14 @@
   border: none;
 }
 
+/* App.css forces every iframe to 350x400 under 992px with !important,
+   which crops the 16:9 video. Win that specificity here. */
+.responsive-iframe-container .responsive-iframe {
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0;
+}
+
 .filter-input {
   width: 150px;
 }
@@ -240,4 +248,11 @@ html {
 .ltdf2027-page {
   overflow-x: clip;
   max-width: 100vw;
+}
+
+/* Full-width Cols inherit a 10px margin from .brevet-btn-container (shared
+   with other pages), pushing them 20px past the viewport on mobile. */
+.ltdf2027-page .brevet-btn-container {
+  margin-left: 0;
+  margin-right: 0;
 }
